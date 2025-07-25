@@ -1,6 +1,8 @@
 from flask import Flask, render_template, request, redirect, url_for, flash
 from flask_sqlalchemy import SQLAlchemy
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.secret_key = 'replace-with-a-secret'
 
